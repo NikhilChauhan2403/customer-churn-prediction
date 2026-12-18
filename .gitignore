@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+.conda/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+# Temporary files
+*.log
+*.tmp
+
+# Streamlit
+.streamlit/secrets.toml
