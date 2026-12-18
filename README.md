@@ -1,5 +1,13 @@
 # Customer Churn Prediction & Retention Analytics
 
+## 🚀 Live Demo
+
+**Try the deployed application:** [Customer Churn Prediction](https://customer-churn-prediction-nikhil.streamlit.app/)
+
+**GitHub Repository:** [View Source Code](https://github.com/NikhilChauhan2403/customer-churn-prediction)
+
+---
+
 An end-to-end Machine Learning project that predicts customer churn probability, segments customers by risk, and provides model-driven explanations to support customer retention decisions.
 
 ## Project Overview
@@ -12,7 +20,6 @@ The application provides:
 - Individual prediction explanations using SHAP.
 - Retention suggestions based on customer characteristics.
 - Interactive Streamlit dashboard for exploring churn patterns.
-
 ## Dataset
 
 **IBM Telco Customer Churn Dataset**
